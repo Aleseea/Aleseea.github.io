@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aleseea Hoffmann · Software Developer</title>
+<meta name="description" content="Aleseea Hoffmann, Software Developer II. Projects: Reel Value, fan-made tools for Fish for Brainrots, and the Fish for Brainrots pages on the Fortnite Creator Islands Wiki.">
+<meta property="og:title" content="Aleseea Hoffmann · Software Developer">
+<meta property="og:description" content="Software Developer II. Web apps end to end, and tools for the games I play.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/35313458?v=4">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/35313458?s=64&v=4">
+<style>
+:root {
+	--bg: #f6f7f9;
+	--card: #ffffff;
+	--text: #16181d;
+	--soft: #5b6270;
+	--line: #e3e6eb;
+	--accent: #0e7ad1;
+	--accent-soft: #e3f1fd;
+	--tag: #eef0f4;
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bg: #111318;
+		--card: #1a1d24;
+		--text: #eef0f4;
+		--soft: #a3aab8;
+		--line: #2a2f39;
+		--accent: #4aa8f0;
+		--accent-soft: #16283a;
+		--tag: #242832;
+	}
+}
+* { box-sizing: border-box; }
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 16px 40px; }
+
+/* header */
+.me { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.me img { width: 112px; height: 112px; border-radius: 50%; border: 3px solid var(--card); box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12); }
+.me h1 { margin: 0; font-size: 32px; line-height: 1.2; }
+.me .role { margin: 4px 0 0; font-size: 18px; color: var(--soft); }
+.links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.btn {
+	display: inline-flex; align-items: center; gap: 8px;
+	padding: 8px 14px; border-radius: 999px;
+	border: 1px solid var(--line); background: var(--card); color: var(--text);
+	font-size: 14px; font-weight: 600; text-decoration: none;
+}
+.btn:hover { border-color: var(--accent); }
+.btn svg { width: 18px; height: 18px; fill: currentColor; }
+.btn-main { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* sections */
+h2 { margin: 48px 0 12px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
+.about p { margin: 0 0 12px; }
+
+/* projects: Reel Value and the wiki work are one project, so they share a frame */
+.family { border: 1px solid var(--line); border-radius: 16px; background: var(--card); overflow: hidden; }
+.family-head { padding: 16px 20px; border-bottom: 1px solid var(--line); background: var(--accent-soft); }
+.family-head h3 { margin: 0; font-size: 18px; }
+.family-head p { margin: 2px 0 0; font-size: 14px; color: var(--soft); }
+.proj { display: flex; gap: 16px; padding: 20px; }
+.proj + .proj { border-top: 1px dashed var(--line); }
+.proj img, .proj .pic { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.proj .pic { display: grid; place-items: center; background: #fa005a; color: #fff; font-weight: 800; font-size: 22px; }
+.proj h4 { margin: 0; font-size: 17px; }
+.proj p { margin: 4px 0 8px; color: var(--soft); font-size: 15px; }
+.proj .go { font-size: 14px; font-weight: 600; margin-right: 14px; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; padding: 0; list-style: none; }
+.tags li { padding: 2px 10px; border-radius: 999px; background: var(--tag); font-size: 12px; color: var(--soft); }
+.link-note { margin: 0; padding: 12px 20px; font-size: 13px; color: var(--soft); border-top: 1px solid var(--line); }
+
+.skills .tags li { font-size: 14px; padding: 4px 12px; color: var(--text); }
+
+footer { margin-top: 56px; font-size: 13px; color: var(--soft); }
+@media (max-width: 520px) {
+	.wrap { padding-top: 32px; }
+	.me { gap: 16px; }
+	.me img { width: 88px; height: 88px; }
+	.me h1 { font-size: 26px; }
+	.proj { flex-direction: column; gap: 10px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+	<header class="me">
+		<img src="https://avatars.githubusercontent.com/u/35313458?s=240&v=4" alt="Aleseea Hoffmann">
+		<div>
+			<h1>Aleseea Hoffmann</h1>
+			<p class="role">Software Developer II</p>
+			<nav class="links" aria-label="Find me">
+				<a class="btn btn-main" href="https://www.linkedin.com/in/aleseea/">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+					LinkedIn
+				</a>
+				<a class="btn" href="https://github.com/Aleseea">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+					GitHub
+				</a>
+				<a class="btn" href="https://www.linkedin.com/in/aleseea/" title="Send me a message on LinkedIn">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+					Message me
+				</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="about">
+		<h2>About</h2>
+		<p>I build web applications end to end: the database and the API, the screens people use, and the tests and deploys that keep it all running. Day to day, at Swordsweeper Industries, that's a large business web app built with Django and React.</p>
+		<p>In my spare time I build tools for a game I play. What started as one calculator on a wiki page is now a phone app that hundreds of players use every month.</p>
+	</section>
+
+	<section>
+		<h2>My projects</h2>
+		<div class="family">
+			<div class="family-head">
+				<h3>Fish for Brainrots tools</h3>
+				<p>Two halves of one project for a Fortnite island: the wiki holds the data and the maths, and the app runs on it.</p>
+			</div>
+			<article class="proj">
+				<img src="https://aleseea.github.io/fish-for-brainrots/icon-192.png" alt="">
+				<div>
+					<h4>Reel Value</h4>
+					<p>Fan-made value, trade and collection tools for phones. It works out what each brainrot earns, checks whether a trade is fair, plans upgrades, and works offline.</p>
+					<ul class="tags"><li>JavaScript</li><li>Preact</li><li>PWA</li><li>Service worker</li><li>No build step</li></ul>
+					<a class="go" href="https://aleseea.github.io/fish-for-brainrots/">Open Reel Value →</a>
+					<a class="go" href="https://github.com/Aleseea/fish-for-brainrots">Code</a>
+				</div>
+			</article>
+			<article class="proj">
+				<div class="pic" aria-hidden="true">W</div>
+				<div>
+					<h4>Fish for Brainrots on the Fortnite Creator Islands Wiki</h4>
+					<p>The pages, data and calculators behind it all: every brainrot, mutation and event, kept in one data module the pages and calculators are built from, so a change in the game is one edit.</p>
+					<ul class="tags"><li>Lua</li><li>MediaWiki</li><li>JavaScript</li><li>CSS</li></ul>
+					<a class="go" href="https://fortnite-creator-islands.fandom.com/wiki/Fish_for_Brainrots">Visit the wiki →</a>
+				</div>
+			</article>
+			<p class="link-note">Reel Value reads its figures live from the wiki, so an update on the wiki shows up in the app on the next load.</p>
+		</div>
+	</section>
+
+	<section class="skills">
+		<h2>Tools I use</h2>
+		<ul class="tags"><li>Python</li><li>Django</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Preact</li><li>PostgreSQL</li><li>Docker</li><li>Lua</li><li>HTML &amp; CSS</li></ul>
+	</section>
+
+	<footer>© 2026 Aleseea Hoffmann</footer>
+</div>
+</body>
+</html>
